@@ -1,0 +1,30 @@
+# Dependencies & Frontend Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri Build Artifacts
+src-tauri/target/
+src-tauri/gen/schemas/
+*.exe
+*.msi
+*.pdb
+
+# Local Vault Data, Backups & Sensitive Configs
+*.db
+*.db-wal
+*.db-shm
+*.salt
+*.ambackup
+config.json
+settings.json
+logs/
+.env
+.env.*
+
+# IDE & OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
