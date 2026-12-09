@@ -1,5 +1,7 @@
 # 桌面账号管理器 (DesktopAccountManager)
 
+> 💡 **快速使用**：普通用户无需配置开发环境，直接前往右侧 **Releases** 页面下载 `setup.exe` 安装包即可使用。
+
 一款面向 Windows 的**本地单机、离线加密**桌面账号管理器，基于 **Tauri v2 + Vue 3 + TypeScript + Rust + SQLCipher** 构建。所有敏感数据仅保存在本地加密数据库与内存中，不依赖任何云端服务器。
 
 ---
